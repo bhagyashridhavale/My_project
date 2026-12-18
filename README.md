@@ -42,7 +42,23 @@ I enjoy combining creativity and technology to develop attractive, responsive, a
 2. 🍽️ [Restaurant Website](https://github.com/bhagyashridhavale/reastaurant_website)  
    Restaurant menu and booking site.
 
-3. 🎨 [Corporate Website](https://github.com/bhagyashridhavale/balaji_website)  
+3. 🎨 [Corporate Website](https://github.com/bhagyashridhavale/balaji_website)
+
+4. 🏗️ [Om Sai Construction Website](https://om-saiconstruction.com/)
+   Construction company website.
+   
+6. 🏗️ [Patil Engineering Website](https://patilengineering.com/)
+   Construction company website.
+   
+8. 🏗️ [K-nanda Website](https://knandaprocess.com/)
+   Construction company website.
+   
+10. 🏗️ [United Biorenewables Website](https://unitedbiorenewables.com/)
+   Construction company website.
+
+12. 🏗️ [JMTB WIN Website](https://jmtbwin.com/)
+   Construction company website.   
+   
 
 ## 🐍 Python Projects
 
