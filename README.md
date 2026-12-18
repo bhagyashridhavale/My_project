@@ -1,4 +1,4 @@
-# 📂 My Projects Collection
+# 📂 Projects
 
 This repository is a **showcase of my work**, including **web design projects** and **Python data/ML projects**.  
 All projects are available as **public repositories** on GitHub.  
